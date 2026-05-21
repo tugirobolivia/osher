@@ -1,0 +1,114 @@
+﻿/* ============================================
+   PROCESS STEPS (Home)
+   ============================================ */
+.process-section {
+  padding: 68px 0 76px;
+  background: var(--white);
+}
+
+.process-section .section-label {
+  text-align: center;
+  justify-content: center;
+}
+
+.process-section h2 {
+  text-align: center;
+  margin-bottom: 46px;
+}
+
+.process-steps {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: nowrap;
+  position: relative;
+}
+
+.process-steps::before {
+  content: '';
+  position: absolute;
+  top: 43px;
+  left: calc(100% / 14);
+  right: calc(100% / 14);
+  height: 2px;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(227, 27, 35, 0.18) 0,
+    rgba(227, 27, 35, 0.18) 42px,
+    var(--red) 42px,
+    var(--red) 54px,
+    rgba(227, 27, 35, 0.18) 54px,
+    rgba(227, 27, 35, 0.18) 96px
+  );
+  z-index: 0;
+}
+
+.process-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+  min-width: 0;
+  max-width: 172px;
+  position: relative;
+  z-index: 1;
+}
+
+.process-step-icon {
+  width: 86px;
+  height: 86px;
+  border: 2px solid var(--gray-mid);
+  border-radius: 50%;
+  background: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(13, 27, 62, 0.14);
+}
+
+.process-step-icon svg {
+  width: 42px;
+  height: 42px;
+  stroke: var(--navy);
+  fill: none;
+  stroke-width: 1.5;
+}
+
+.process-step-icon::after {
+  content: '';
+  position: absolute;
+  bottom: -9px;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 7px solid var(--red);
+  transform: translateX(-50%);
+}
+
+.process-step-number {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--red);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.process-step h4 {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
+  line-height: 1.25;
+}
+
+.process-step p {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+

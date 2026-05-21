@@ -1,0 +1,20 @@
+﻿/* OSHER INTERNATIONAL - CSS entrypoint */
+@import url('./base/foundation.css');
+@import url('./components/navbar.css');
+@import url('./components/buttons.css');
+@import url('./sections/hero.css');
+@import url('./sections/stats-bar.css');
+@import url('./sections/about-preview.css');
+@import url('./sections/services.css');
+@import url('./sections/industries-carousel.css');
+@import url('./sections/process.css');
+@import url('./components/cta-banner.css');
+@import url('./pages/about.css');
+@import url('./pages/services-page.css');
+@import url('./pages/industries-page.css');
+@import url('./pages/process-page.css');
+@import url('./pages/contact.css');
+@import url('./components/footer.css');
+@import url('./utilities/animations.css');
+@import url('./utilities/responsive.css');
+@import url('./utilities/overrides.css');

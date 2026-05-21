@@ -1,0 +1,125 @@
+﻿/* ============================================
+   PAGE: INDUSTRIAS
+   ============================================ */
+.industries-page-grid {
+  padding: 0 0 70px;
+  background: linear-gradient(180deg, transparent 0 clamp(180px, 15vw, 260px), rgba(255,255,255,0.92) clamp(240px, 19vw, 320px), var(--white) clamp(300px, 24vw, 400px) 100%);
+  position: relative;
+  z-index: 20;
+  margin-top: clamp(-360px, -24vw, -260px);
+}
+
+.industries-page-grid .container {
+  max-width: none;
+  padding-left: clamp(16px, 2.2vw, 40px);
+  padding-right: clamp(16px, 2.2vw, 40px);
+}
+
+.industry-card {
+  background: var(--white);
+  border: 1px solid rgba(13, 27, 62, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: var(--transition);
+  display: grid;
+  grid-template-columns: 46% 54%;
+  min-height: 0;
+  height: clamp(170px, 12.5vw, 220px);
+  box-shadow: 0 10px 28px rgba(13, 27, 62, 0.12);
+}
+
+.industry-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: transparent;
+}
+
+.industry-card-image {
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.industry-card-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(255,255,255,0) 72%, rgba(255,255,255,0.82) 100%);
+}
+
+.industry-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.industry-card-content {
+  padding: clamp(16px, 1.15vw, 22px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.industry-card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.industry-card-header svg {
+  width: 38px;
+  height: 38px;
+  padding: 9px;
+  stroke: var(--white);
+  background: var(--navy);
+  border-radius: 50%;
+  fill: none;
+  stroke-width: 1.5;
+  flex-shrink: 0;
+}
+
+.industry-card-header h4 {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-size: clamp(0.86rem, 0.92vw, 1.08rem);
+  font-weight: 900;
+  color: var(--navy);
+  line-height: 1.16;
+}
+
+.industry-card-header h4::after {
+  content: '';
+  display: block;
+  width: 30px;
+  height: 3px;
+  background: var(--red);
+  margin-top: 8px;
+}
+
+.industry-card-list {
+  list-style: none;
+}
+
+.industry-card-list li {
+  font-size: clamp(0.68rem, 0.72vw, 0.82rem);
+  color: var(--text-body);
+  padding: 3px 0 3px 16px;
+  position: relative;
+  line-height: 1.25;
+}
+
+.industry-card-list li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--red);
+  font-weight: 700;
+}
+
+.industries-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(18px, 1.45vw, 26px);
+}
+

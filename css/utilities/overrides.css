@@ -1,0 +1,16 @@
+﻿/* ============================================
+   UTILITY: hide sections
+   ============================================ */
+#inicio.active {
+  display: block;
+  padding-top: 0;
+}
+
+/* Todas las pages con hero flush al navbar */
+#sobre-nosotros,
+#servicios,
+#industrias,
+#como-funciona,
+#contactenos {
+  padding-top: 0;
+}

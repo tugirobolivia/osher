@@ -1,0 +1,682 @@
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 1280px) {
+  :root {
+    --container-padding: 0 56px;
+    --navbar-height: 96px;
+  }
+
+  .navbar-menu {
+    gap: 24px;
+  }
+
+  .btn-cta-nav {
+    width: 220px;
+  }
+
+  .hero-content {
+    max-width: min(720px, 55vw);
+  }
+
+  .hero-content h1 {
+    font-size: clamp(3.5rem, 5vw, 4.35rem);
+  }
+
+  .hero-subtitle {
+    font-size: 1.55rem;
+  }
+
+  .hero-description {
+    font-size: 0.94rem;
+  }
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --container-padding: 0 36px;
+    --navbar-height: 84px;
+  }
+
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 1.9rem; }
+
+  .navbar-logo img {
+    height: 64px;
+  }
+
+  .navbar-menu {
+    gap: 18px;
+  }
+
+  .navbar-menu a,
+  .btn-cta-nav {
+    font-size: 0.72rem;
+  }
+
+  .btn-cta-nav {
+    width: 188px;
+    min-height: 48px;
+    padding: 0 16px;
+  }
+
+  .hero {
+    min-height: 640px;
+    background:
+      linear-gradient(90deg, #fff 0%, rgba(255,255,255,0.95) 34%, rgba(255,255,255,0.55) 58%, rgba(255,255,255,0.04) 100%),
+      url('../../assets/images/ship_port.png') center right / cover no-repeat;
+  }
+
+  .hero-content {
+    max-width: 620px;
+  }
+
+  .hero-content h1 {
+    font-size: 3.75rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.35rem;
+  }
+
+  .stats-bar .container {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 32px;
+  }
+
+  .stat-item:nth-child(4)::before {
+    display: none;
+  }
+
+  .about-preview .container,
+  .about-page-hero .container,
+  .page-hero .container,
+  .contact-section .container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-text,
+  .contact-left {
+    padding-right: 0;
+  }
+
+  .contact-left {
+    padding-top: calc(var(--navbar-height) + 52px);
+  }
+
+  .contact-form-wrapper {
+    padding-top: calc(var(--navbar-height) + 52px);
+  }
+
+  .about-page-hero {
+    min-height: auto;
+  }
+
+  .about-page-hero .container {
+    padding: var(--container-padding);
+  }
+
+  .about-hero-text {
+    padding-top: calc(var(--navbar-height) + 22px);
+    padding-bottom: 34px;
+  }
+
+  .about-hero-text h1 {
+    font-size: clamp(3.2rem, 8vw, 5.4rem);
+    white-space: normal;
+  }
+
+  .about-hero-text h2 {
+    font-size: clamp(1.6rem, 3.8vw, 2.4rem);
+  }
+
+  .about-hero-image {
+    min-height: 360px;
+    margin-left: 0;
+  }
+
+  .about-hero-image img {
+    width: 100%;
+  }
+
+  .about-hero-overlay {
+    width: min(520px, calc(100% - 48px));
+    right: 24px;
+    bottom: 24px;
+  }
+
+  .page-hero-image,
+  .contact-bg-image {
+    display: none;
+  }
+
+  #servicios .page-hero,
+  #industrias .page-hero {
+    min-height: 500px;
+  }
+
+  #servicios .page-hero .container,
+  #industrias .page-hero .container {
+    display: block;
+  }
+
+  #servicios .page-hero-text,
+  #industrias .page-hero-text {
+    max-width: 720px;
+    padding: 18px 0 230px;
+  }
+
+  #servicios .page-hero-text h1,
+  #industrias .page-hero-text h1 {
+    font-size: clamp(3rem, 6vw, 4.4rem);
+  }
+
+  #servicios .page-hero-text p,
+  #industrias .page-hero-text p {
+    font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+  }
+
+  #servicios .page-hero-image,
+  #industrias .page-hero-image {
+    display: block;
+  }
+
+  .services-grid,
+  .services-page-grid .services-grid,
+  .industries-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #servicios .service-card-rich,
+  .industry-card {
+    height: 210px;
+    min-height: 0;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* como-funciona: viejo selector dejado para compatibilidad */
+  .como-funciona-content .container {
+    grid-template-columns: 1fr;
+  }
+
+  .footer .container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  :root {
+    --container-padding: 0 24px;
+    --navbar-height: 72px;
+  }
+
+  .navbar {
+    background: rgba(255,255,255,0.96);
+  }
+
+  .navbar-logo img {
+    height: 54px;
+  }
+
+  .navbar-menu {
+    display: none;
+    position: fixed;
+    top: var(--navbar-height);
+    left: 0;
+    right: 0;
+    background: var(--white);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px 24px 20px;
+    gap: 0;
+    box-shadow: none;
+    border-top: 1px solid var(--gray-mid);
+  }
+
+  .navbar-menu.open {
+    display: flex;
+  }
+
+  .navbar-menu a {
+    width: 100%;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--gray-light);
+    font-size: 0.82rem;
+  }
+
+  .btn-cta-nav {
+    width: 100%;
+    margin-top: 12px;
+    min-height: 48px;
+  }
+
+  .navbar-toggle {
+    display: flex;
+  }
+
+  .hero {
+    min-height: auto;
+    align-items: flex-start;
+    background:
+      linear-gradient(90deg, #fff 0%, rgba(255,255,255,0.92) 48%, rgba(255,255,255,0.62) 100%),
+      url('../../assets/images/ship_port.png') center right / cover no-repeat;
+  }
+
+  .hero-content {
+    max-width: 620px;
+    padding-top: calc(var(--navbar-height) + 48px);
+    padding-bottom: 64px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(3rem, 9vw, 4rem);
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+
+  .hero-description {
+    font-size: 0.92rem;
+    max-width: 580px;
+  }
+
+  .hero-buttons .btn {
+    min-width: 190px;
+    min-height: 52px;
+  }
+
+  .stats-bar .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat-item:nth-child(odd)::before {
+    display: none;
+  }
+
+  .about-preview,
+  .services-section,
+  .process-section {
+    padding: 56px 0;
+  }
+
+  .about-preview .container {
+    gap: 34px;
+  }
+
+  .carousel-card {
+    min-width: calc((100% - 20px) / 2);
+  }
+
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .process-steps::before {
+    display: none;
+  }
+
+  .process-step {
+    max-width: none;
+  }
+
+  .industries-bar .container,
+  .cta-banner .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .industries-bar .container {
+    grid-template-columns: 1fr;
+    padding: 0 24px 24px;
+  }
+
+  .years-badge {
+    align-self: stretch;
+    border-radius: 10px;
+  }
+
+  .industries-icons {
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .industry-icon-item {
+    border-left: 0;
+  }
+
+  .cta-banner-left {
+    flex-direction: column;
+  }
+
+  .cta-banner-center {
+    border-left: 0;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-left: 0;
+    padding-top: 20px;
+  }
+
+  .contact-form-wrapper {
+    max-width: 100%;
+    padding: 8px 0 36px;
+  }
+
+  #servicios .page-hero,
+  #industrias .page-hero {
+    min-height: 390px;
+  }
+
+  #servicios .page-hero-text,
+  #industrias .page-hero-text {
+    max-width: 100%;
+    padding: calc(var(--navbar-height) + 16px) 0 150px;
+  }
+
+  #servicios .services-page-grid,
+  .industries-page-grid {
+    margin-top: -126px;
+    background: linear-gradient(180deg, transparent 0 64px, var(--white) 64px 100%);
+  }
+
+  #servicios .service-card-rich,
+  .industry-card {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  #servicios .service-card-rich-top {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  #servicios .service-card-rich-text,
+  #servicios .service-card-rich-body,
+  #servicios .service-card-rich-img {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  #servicios .service-card-rich-img {
+    height: 210px;
+    order: -1;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 0%, transparent 100%);
+  }
+
+  #servicios .service-card-rich-text {
+    padding-bottom: 18px;
+  }
+
+  #servicios .cta-banner .container,
+  #industrias .cta-banner .container {
+    padding: 24px;
+  }
+
+  /* ── COMO FUNCIONA mobile layout ── */
+  #como-funciona .cf-image-pane {
+    position: relative;
+    top: auto; bottom: auto; right: auto;
+    width: 100%;
+    height: auto;
+    pointer-events: auto;
+  }
+
+  #como-funciona .cf-image-pane img {
+    height: clamp(200px, 46vw, 300px);
+  }
+
+  /* Fade solo abajo en mobile, quita el de izquierda */
+  #como-funciona .cf-image-pane::before {
+    height: 100%;
+    background: linear-gradient(180deg,
+      transparent 0%, transparent 55%,
+      rgba(255,255,255,0.65) 82%, #ffffff 100%);
+  }
+
+  #como-funciona .cf-image-pane::after {
+    display: none;
+  }
+
+  #como-funciona .cf-image-pane .commitment-card {
+    position: static;
+    width: auto;
+    right: auto;
+    align-self: stretch;
+    margin: 16px 24px 0;
+    border-radius: 10px;
+  }
+
+  /* El texto va debajo de la imagen, no detrás del nav */
+  #como-funciona .cf-content .breadcrumb {
+    padding-top: 28px;
+  }
+
+  #como-funciona .timeline {
+    max-width: none;
+  }
+
+  #como-funciona .cf-subtitle {
+    max-width: none;
+  }
+
+  /* ── CONTACT mobile ── */
+  .contact-left {
+    padding: calc(var(--navbar-height) + 52px) 0 40px;
+  }
+
+  .contact-form-wrapper {
+    max-width: 100%;
+    padding: calc(var(--navbar-height) + 52px) 0 40px;
+    align-self: start;
+  }
+}
+
+@media (max-width: 620px) {
+  :root {
+    --container-padding: 0 18px;
+    --navbar-height: 66px;
+  }
+
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.55rem; }
+
+  .section-title {
+    font-size: 1.65rem;
+  }
+
+  .section-label {
+    font-size: 0.68rem;
+    letter-spacing: 1.4px;
+  }
+
+  .navbar-logo img {
+    height: 46px;
+  }
+
+  .hero {
+    background:
+      linear-gradient(180deg, rgba(255,255,255,0.96) 0%, rgba(255,255,255,0.9) 58%, rgba(255,255,255,0.76) 100%),
+      url('../../assets/images/ship_port.png') center right / cover no-repeat;
+  }
+
+  .hero-content {
+    padding-top: calc(var(--navbar-height) + 34px);
+    padding-bottom: 48px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(2.45rem, 12vw, 3.35rem);
+    line-height: 1.03;
+  }
+
+  .hero-subtitle {
+    font-size: 1.08rem;
+  }
+
+  .hero-description {
+    font-size: 0.88rem;
+    line-height: 1.55;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .stats-bar .container,
+  .services-grid,
+  .services-page-grid .services-grid,
+  .industries-grid,
+  .values-grid,
+  .footer .container,
+  .process-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-item::before {
+    display: none;
+  }
+
+  .about-image {
+    height: 280px;
+  }
+
+  .about-stats {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .about-stat span {
+    max-width: none;
+  }
+
+  .industry-card {
+    grid-template-columns: 1fr;
+  }
+
+  #servicios .page-hero,
+  #industrias .page-hero {
+    min-height: 340px;
+  }
+
+  #servicios .page-hero-text,
+  #industrias .page-hero-text {
+    padding: calc(var(--navbar-height) + 12px) 0 116px;
+  }
+
+  #servicios .page-hero-text h1,
+  #industrias .page-hero-text h1 {
+    font-size: clamp(2.25rem, 10vw, 3.2rem);
+  }
+
+  #servicios .page-hero-text p,
+  #industrias .page-hero-text p {
+    font-size: 1rem;
+    line-height: 1.45;
+  }
+
+  #servicios .services-page-grid .services-grid,
+  .industries-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #servicios .service-card-rich h4,
+  .industry-card-header h4 {
+    font-size: 1.16rem;
+  }
+
+  .industry-card-image {
+    height: 190px;
+  }
+
+  .carousel-card {
+    min-width: 100%;
+  }
+
+  /* Timeline: quita el círculo numerado, solo icono + card */
+  .timeline-step {
+    grid-template-columns: 44px minmax(0, 1fr) !important;
+    column-gap: 14px;
+  }
+
+  .timeline-step-num {
+    display: none;
+  }
+
+  .timeline-step-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .timeline-step:not(:last-child)::before {
+    left: 21px;
+    top: 44px;
+    height: calc(100% + 8px);
+  }
+
+  .timeline-step-card {
+    padding: 12px 16px;
+  }
+
+  /* About hero ajustes mobile */
+  .about-hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .about-hero-image {
+    min-height: 260px;
+  }
+
+  .about-hero-overlay {
+    width: calc(100% - 32px);
+    right: 16px;
+    bottom: 16px;
+    padding: 18px 20px;
+  }
+
+  .about-hero-overlay-item {
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  /* Industries bar: 2 iconos por fila en pantallas muy pequeñas */
+  .industries-icons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Como funciona commitment card full-width en mobile */
+  #como-funciona .cf-image-pane .commitment-card {
+    margin: 16px 0 0;
+    border-radius: 0;
+  }
+
+  /* Contact */
+  .contact-left {
+    padding-top: calc(var(--navbar-height) + 20px);
+  }
+
+  .contact-form {
+    padding: 28px 20px;
+  }
+
+  /* Hero buttons apilados */
+  .hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+    min-width: 0;
+  }
+}

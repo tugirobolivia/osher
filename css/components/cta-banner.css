@@ -1,0 +1,57 @@
+﻿/* ============================================
+   CTA BANNER
+   ============================================ */
+.cta-banner {
+  background: var(--navy-dark);
+  padding: 40px 0;
+}
+
+.cta-banner .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.cta-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cta-banner-icon {
+  width: 60px;
+  height: 60px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cta-banner-icon svg {
+  width: 28px;
+  height: 28px;
+  stroke: var(--white);
+  fill: none;
+  stroke-width: 1.5;
+}
+
+.cta-banner h3 {
+  color: var(--white);
+  font-size: 1.3rem;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.cta-banner-center {
+  flex: 1;
+  color: rgba(255,255,255,0.7);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  border-left: 1px solid rgba(255,255,255,0.2);
+  padding-left: 30px;
+}
+

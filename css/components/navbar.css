@@ -1,0 +1,133 @@
+﻿/* ============================================
+   NAVBAR
+   ============================================ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--navbar-height);
+  background: transparent;
+  z-index: 1000;
+  display: flex;
+  align-items: flex-start;
+  box-shadow: none;
+  border: 0;
+  transform: translateY(0);
+  transition: transform 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+  will-change: transform;
+}
+
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 10px 28px rgba(13, 27, 62, 0.1);
+}
+
+.navbar.hidden {
+  transform: translateY(-100%);
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: var(--navbar-height);
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.navbar-logo img {
+  height: clamp(70px, 4.75vw, 86px);
+  width: auto;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: clamp(22px, 2.15vw, 42px);
+}
+
+.navbar-menu a {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-size: clamp(0.78rem, 0.72vw, 0.9rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  color: #202633;
+  position: relative;
+  padding: 6px 0 9px;
+  white-space: nowrap;
+}
+
+.navbar-menu a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--red);
+  transition: width 0.3s ease;
+}
+
+.navbar-menu a:hover::after,
+.navbar-menu a.active::after {
+  width: 100%;
+}
+
+.navbar-menu a.active {
+  color: #202633;
+}
+
+.navbar-menu a.active::after {
+  background: var(--red);
+}
+
+.btn-cta-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0a3763;
+  color: var(--white) !important;
+  width: clamp(210px, 17vw, 270px);
+  min-height: 56px;
+  padding: 0 24px;
+  border-radius: 8px;
+  font-size: clamp(0.78rem, 0.72vw, 0.9rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  transition: var(--transition);
+  box-shadow: none;
+}
+
+.navbar-menu .btn-cta-nav::after {
+  display: none;
+}
+
+.btn-cta-nav:hover {
+  background: #092f55;
+  transform: translateY(-1px);
+  box-shadow: none;
+}
+
+/* Hamburger */
+.navbar-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.navbar-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--navy);
+  transition: var(--transition);
+}
+

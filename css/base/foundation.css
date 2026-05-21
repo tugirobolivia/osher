@@ -1,0 +1,197 @@
+﻿/* ============================================
+   OSHER INTERNATIONAL — Design System & Styles
+   Replica 1:1 from PDF Mockup
+   ============================================ */
+
+/* --- Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:ital,wght@0,700;0,800;0,900;1,700;1,800&display=swap');
+
+/* --- CSS Custom Properties --- */
+:root {
+  --navy: #0D1B3E;
+  --navy-dark: #091429;
+  --navy-medium: #0F2248;
+  --red: #E31B23;
+  --red-hover: #c81219;
+  --blue: #2B7DE9;
+  --blue-light: #3B8AF0;
+  --white: #FFFFFF;
+  --gray-lightest: #F8FAFB;
+  --gray-light: #F5F7FA;
+  --gray-mid: #E8ECF1;
+  --gray-border: #D1D9E6;
+  --text-dark: #1A1A2E;
+  --text-body: #333B4F;
+  --text-muted: #6B7280;
+  --shadow-sm: 0 1px 3px rgba(13, 27, 62, 0.08);
+  --shadow-md: 0 4px 12px rgba(13, 27, 62, 0.10);
+  --shadow-lg: 0 8px 30px rgba(13, 27, 62, 0.12);
+  --shadow-card: 0 2px 8px rgba(13, 27, 62, 0.07);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --transition: all 0.3s ease;
+  --container-max: 1440px;
+  --container-padding: 0 clamp(24px, 5.8vw, 96px);
+  --navbar-height: 104px;
+}
+
+/* --- Reset & Base --- */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--text-body);
+  background-color: var(--white);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* --- Container --- */
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--container-padding);
+}
+
+/* --- Typography --- */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--navy);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 2.25rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.125rem; }
+
+.text-red { color: var(--red); }
+.text-navy { color: var(--navy); }
+.text-white { color: var(--white); }
+.text-muted { color: var(--text-muted); }
+
+.font-italic { font-style: italic; }
+
+/* --- Section Titles --- */
+.section-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--red);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.section-label::before {
+  content: '';
+  display: inline-block;
+  width: 30px;
+  height: 3px;
+  background: var(--red);
+}
+
+.section-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--navy);
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 4px;
+  background: var(--red);
+  margin-top: 14px;
+  border-radius: 2px;
+}
+
+.section-title.centered {
+  text-align: center;
+}
+
+.section-title.centered::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-subtitle {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  max-width: 700px;
+  line-height: 1.7;
+  margin-top: 16px;
+}
+
+.section-subtitle.centered {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* --- Breadcrumb --- */
+.breadcrumb {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  padding-top: 20px;
+}
+
+.breadcrumb a {
+  color: var(--text-muted);
+}
+
+.breadcrumb a:hover {
+  color: var(--navy);
+}
+
+.breadcrumb span {
+  margin: 0 6px;
+  color: var(--gray-border);
+}
+
