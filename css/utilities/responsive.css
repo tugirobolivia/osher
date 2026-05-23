@@ -63,9 +63,7 @@
 
   .hero {
     min-height: 640px;
-    background:
-      linear-gradient(90deg, #fff 0%, rgba(255,255,255,0.95) 34%, rgba(255,255,255,0.55) 58%, rgba(255,255,255,0.04) 100%),
-      url('../../assets/images/hero-home.jpg') center right / cover no-repeat;
+    background: transparent;
   }
 
   .hero-content {

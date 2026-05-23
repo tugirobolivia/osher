@@ -7,15 +7,50 @@
   min-height: clamp(620px, 49vw, 760px);
   display: flex;
   align-items: center;
-  background:
-    linear-gradient(90deg, #fff 0%, #fff 19%, rgba(255,255,255,0.95) 30%, rgba(255,255,255,0.66) 43%, rgba(255,255,255,0.08) 61%, rgba(255,255,255,0) 100%),
-    url('../../assets/images/hero-home.jpg') center right / cover no-repeat;
   overflow: hidden;
+  background: var(--white);
+}
+
+/* Gradient overlay sobre todas las slides */
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,
+    #fff 0%, #fff 19%,
+    rgba(255,255,255,0.95) 30%,
+    rgba(255,255,255,0.66) 43%,
+    rgba(255,255,255,0.08) 61%,
+    rgba(255,255,255,0) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Slideshow */
+.hero-slideshow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center right;
+  opacity: 0;
+  transition: opacity 1.4s ease-in-out;
+}
+
+.hero-slide.active {
+  opacity: 1;
 }
 
 .hero .container {
   display: block;
   width: 100%;
+  position: relative;
+  z-index: 2;
 }
 
 .hero-content {
