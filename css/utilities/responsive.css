@@ -65,7 +65,7 @@
     min-height: 640px;
     background:
       linear-gradient(90deg, #fff 0%, rgba(255,255,255,0.95) 34%, rgba(255,255,255,0.55) 58%, rgba(255,255,255,0.04) 100%),
-      url('../../assets/images/ship_port.png') center right / cover no-repeat;
+      url('../../assets/images/hero-home.jpg') center right / cover no-repeat;
   }
 
   .hero-content {
@@ -190,8 +190,8 @@
 
   #servicios .service-card-rich,
   .industry-card {
-    height: 210px;
-    min-height: 0;
+    min-height: clamp(190px, 14vw, 230px);
+    height: auto;
   }
 
   .values-grid {
@@ -263,7 +263,7 @@
     align-items: flex-start;
     background:
       linear-gradient(90deg, #fff 0%, rgba(255,255,255,0.92) 48%, rgba(255,255,255,0.62) 100%),
-      url('../../assets/images/ship_port.png') center right / cover no-repeat;
+      url('../../assets/images/hero-home.jpg') center right / cover no-repeat;
   }
 
   .hero-content {
@@ -501,7 +501,7 @@
   .hero {
     background:
       linear-gradient(180deg, rgba(255,255,255,0.96) 0%, rgba(255,255,255,0.9) 58%, rgba(255,255,255,0.76) 100%),
-      url('../../assets/images/ship_port.png') center right / cover no-repeat;
+      url('../../assets/images/hero-home.jpg') center right / cover no-repeat;
   }
 
   .hero-content {

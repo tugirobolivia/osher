@@ -170,8 +170,8 @@
 }
 
 #servicios .service-card-rich {
-  min-height: 0;
-  height: clamp(170px, 12.5vw, 220px);
+  min-height: clamp(190px, 14vw, 240px);
+  height: auto;
   border-radius: 10px;
   border-color: rgba(13, 27, 62, 0.1);
   box-shadow: 0 10px 28px rgba(13, 27, 62, 0.12);
