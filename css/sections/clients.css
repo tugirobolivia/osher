@@ -1,56 +1,78 @@
 /* ============================================
-   CLIENTS SECTION
+   CLIENTS SECTION — carrusel infinito
    ============================================ */
 .clients-section {
-  padding: clamp(52px, 4.5vw, 88px) 0;
-  background: var(--gray-light);
+  padding: clamp(48px, 4vw, 80px) 0 clamp(52px, 4.5vw, 88px);
+  background: var(--white);
+  overflow: hidden;
 }
 
 .clients-subtitle {
   text-align: center;
-  max-width: 680px;
+  max-width: 660px;
   margin: 0 auto clamp(36px, 3vw, 56px);
   color: var(--text-muted);
   font-size: clamp(0.9rem, 1vw, 1.05rem);
-  line-height: 1.55;
+  line-height: 1.6;
 }
 
-.clients-logos {
+/* ── Wrapper con fade en los bordes ── */
+.clients-carousel-wrapper {
+  position: relative;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    #000 8%,
+    #000 92%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    #000 8%,
+    #000 92%,
+    transparent 100%
+  );
+}
+
+/* ── Track animado ── */
+.clients-track {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
   align-items: center;
-  gap: clamp(16px, 2.5vw, 40px);
+  gap: clamp(32px, 4vw, 72px);
+  width: max-content;
+  padding: 12px 0;
+  animation: clients-scroll 28s linear infinite;
 }
 
+.clients-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes clients-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ── Logos sin card ── */
 .client-logo-item {
+  flex: 0 0 auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 18px 28px;
-  background: var(--white);
-  border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-  min-width: 140px;
-  max-width: 200px;
-  transition: box-shadow 0.25s ease, transform 0.25s ease;
-}
-
-.client-logo-item:hover {
-  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
-  transform: translateY(-2px);
 }
 
 .client-logo-item img {
-  max-width: 140px;
-  max-height: 72px;
+  height: clamp(70px, 8vw, 120px);
   width: auto;
-  height: auto;
+  max-width: 240px;
   object-fit: contain;
-  filter: grayscale(30%) opacity(0.85);
-  transition: filter 0.3s ease;
+  filter: grayscale(20%) opacity(0.82);
+  transition: filter 0.3s ease, transform 0.3s ease;
 }
 
 .client-logo-item:hover img {
   filter: grayscale(0%) opacity(1);
+  transform: scale(1.06);
 }
