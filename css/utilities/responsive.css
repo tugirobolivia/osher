@@ -474,6 +474,13 @@
   }
 }
 
+@media (max-width: 860px) {
+  .client-logo-item {
+    min-width: 110px;
+    padding: 14px 18px;
+  }
+}
+
 @media (max-width: 620px) {
   :root {
     --container-padding: 0 18px;
